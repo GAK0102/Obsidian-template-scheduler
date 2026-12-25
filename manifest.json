@@ -1,0 +1,10 @@
+{
+  "id": "template-scheduler",
+  "name": "Template Scheduler",
+  "version": "1.0.0",
+  "minAppVersion": "1.4.0",
+  "description": "Schedule Markdown template files and Templater scripts to run automatically on recurring intervals or at a specific date and time.",
+  "author": "GAK0102",
+  "authorUrl": "https://github.com/GAK0102/",
+  "isDesktopOnly": false
+}
