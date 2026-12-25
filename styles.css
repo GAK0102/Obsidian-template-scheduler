@@ -1,24 +1,15 @@
 .ts-schedule-card {
-
-&#x20; border: 1px solid var(--background-modifier-border);
-
-&#x20; padding: 12px;
-
-&#x20; margin-bottom: 12px;
-
-&#x20; border-radius: 6px;
-
+  border: 1px solid var(--background-modifier-border);
+  padding: 12px;
+  margin-bottom: 12px;
+  border-radius: 6px;
 }
-
-
 
 .ts-schedule-header {
-
-&#x20; font-weight: 600;
-
-&#x20; margin-bottom: 8px;
-
+  font-weight: 600;
+  margin-bottom: 8px;
 }
+
 
 
 
